@@ -101,7 +101,6 @@ Default section order:
 
 - `AGENTS.md` files are written in English; every other file is in Polish unless it quotes English source material
 - Keep `AGENTS.md` information density high; trim anything derivable from the files themselves
-- Refer to Linear issues in user-facing messages as markdown links (global rule in `~/.claude/CLAUDE.md`)
 - Guardrail: when the user proposes an unusual use of a tool (a convention that tool's typical users would not recognise), say so before implementing; reference case: Linear used as a logbook in ZPO-Manager, fixed in IncreMental
 - `AGENTS.md` and strategy docs never hold work state (progress, todo lists, done markers); state lives in the artifact it describes or in the tracker built for it
 
